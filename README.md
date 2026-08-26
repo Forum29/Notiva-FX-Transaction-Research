@@ -91,4 +91,9 @@ The results should therefore be interpreted as model-generated observations, not
 - Git
 - GitHub
 ## Author
-Student research project developed during an internship at Notiva Solutions.
+Forum  Tailor
+B.Tech. Robotics & Automation
+Zeal College of Engineering and Research, Pune
+This project was developed as an independent student research project based on concepts learned during an internship at Notiva Solutions.
+The transaction data used in this project is synthetic and was generated using the accompanying Python simulation.
+© 2026 Forum Tailor. All rights reserved.
