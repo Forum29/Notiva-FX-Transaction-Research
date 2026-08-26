@@ -1,0 +1,5 @@
+currency_pair,base_currency,quote_currency,illustrative_interbank_rate,spread_bps,markup_bps,expected_settlement_days,validation_failure_probability,network_failure_probability,retry_success_probability
+EUR/USD,EUR,USD,1.08,16,6,2,0.025,0.06,0.65
+GBP/USD,GBP,USD,1.27,17,7,2,0.025,0.06,0.65
+USD/JPY,USD,JPY,150.0,17,6,2,0.025,0.06,0.65
+EUR/GBP,EUR,GBP,0.86,15,6,2,0.025,0.06,0.65

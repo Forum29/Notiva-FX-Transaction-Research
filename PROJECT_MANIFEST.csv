@@ -1,0 +1,21 @@
+path,type,purpose
+data/scenario_inputs.csv,Input assumptions,4 currency pairs; one row per pair
+data/transaction_results.csv,Synthetic transaction dataset,"12,000 rows; one row per transaction"
+results/overall_summary.csv,Overall metrics,One row
+results/by_currency_pair.csv,Currency-pair comparison,4 rows
+results/exception_summary.csv,Exception summary,One row per exception category
+results/reconciliation_summary.csv,Reconciliation summary,4 rows
+figures/01_transaction_outcomes.png,Figure,Overall outcome split
+figures/02_stp_by_currency_pair.png,Figure,STP comparison
+figures/03_latency_by_currency_pair.png,Figure,Mean and P95 latency
+figures/04_exception_composition.png,Figure,Exception composition
+figures/05_reconciliation_by_currency_pair.png,Figure,Reconciliation comparison
+src/simulate_fx_transactions.py,Python,Generates synthetic transactions
+src/analyze_fx_transactions.py,Python,Creates results and figures
+paper/Notiva_FX_Transactions_Research_Paper.docx,Research paper,Editable version
+paper/Notiva_FX_Transactions_Research_Paper.pdf,Research paper,PDF version
+docs/DATA_DICTIONARY.md,Documentation,Plain-English CSV guide
+docs/PRESENTATION_GUIDE.md,Documentation,Presentation preparation
+docs/SOURCE_BASIS.md,Documentation,Internship and company context
+README.md,Documentation,Project instructions
+requirements.txt,Python dependencies,Minimal dependency list

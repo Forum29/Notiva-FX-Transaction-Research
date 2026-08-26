@@ -1,0 +1,6 @@
+exception_category,transactions,percent
+none,11243,93.69166666666666
+validation,319,2.658333333333333
+network_unresolved,237,1.975
+compliance_hold,191,1.5916666666666666
+threshold_review,10,0.08333333333333333

@@ -1,0 +1,2 @@
+transactions,currency_pairs,stp_rate_percent,manual_review_resolved_percent,unresolved_network_percent,mean_latency_seconds,p95_latency_seconds,mean_pricing_margin_quote,reconciliation_match_percent,network_failure_percent,mean_intermediary_banks
+12000,4,93.69166666666666,4.333333333333334,1.975,1.7035904166666667,3.072149999999998,296.39745666666664,97.675,5.591666666666667,0.54875
