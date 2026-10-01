@@ -20,7 +20,7 @@ Open the project folder in VS Code.
 python -m pip install -r requirements.txt
 2. Generate the synthetic transaction data: python src/simulate_fx_transactions.py
 3. Generate the analysis results and figures: python src/analyze_fx_transactions.py
-The second script creates the five figures in figures/ and the four summary CSV files in results/.
+The second script creates the five figures in `figures/` and the four summary CSV files in `results/`.
 ## Important Interpretation
 The numerical results describe the behavior of this simulation model only.
 They are not:
@@ -31,21 +31,21 @@ They are not:
 - Predictions of future FX performance
 The project is intended to demonstrate how FX transaction workflows can be represented, simulated, analyzed, and interpreted using Python and synthetic data.
 ## Main Files
-1] Data
+1. Data
 - data/scenario_inputs.csv — assumptions used by the simulation.
 - data/transaction_results.csv — one row per synthetic FX transaction.
-2] Results
+2. Results
 - results/overall_summary.csv — overall transaction-processing metrics.
 - results/by_currency_pair.csv — comparison of the four currency pairs.
 - results/exception_summary.csv — counts and percentages of transaction exceptions.
 - results/reconciliation_summary.csv — reconciliation results by currency pair.
-3] Figures
+3. Figures
 - figures/01_transaction_outcomes.png — overall transaction outcome split.
 - figures/02_stp_by_currency_pair.png — STP comparison across currency pairs.
 - figures/03_latency_by_currency_pair.png — mean and P95 processing latency.
 - figures/04_exception_composition.png — composition of transaction exceptions.
 - figures/05_reconciliation_by_currency_pair.png — reconciliation comparison across currency pairs.
-4] Research Paper
+4. Research Paper
 - paper/Research Paper.docx — editable research paper.
 - paper/Research Paper.pdf — PDF version of the research paper.
 ## Documentation
@@ -86,7 +86,7 @@ The results should therefore be interpreted as model-generated observations, not
 - Python
 - NumPy
 - Pandas
--- Matplotlib
+- Matplotlib
 - CSV-based synthetic data
 - Git
 - GitHub
