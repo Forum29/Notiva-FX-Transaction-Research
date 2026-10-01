@@ -54,7 +54,7 @@ The project is intended to demonstrate how FX transaction workflows can be repre
 - docs/SOURCE_BASIS.md — basis and sources used for the project.
 ## Scientific Honesty
 This is a synthetic computational study based on concepts learned during the Notiva Solutions internship.
-The project should be presented as a student research model and not as a reconstruction of Notiva's internal systems or proprietary transaction data.
+This project is a student research model and is not a reconstruction of Notiva's internal systems or proprietary transaction data.
 ## Project Scope
 The project focuses on a simplified FX transaction workflow and examines several operational factors:
 - Transaction validation
@@ -91,9 +91,8 @@ The results should therefore be interpreted as model-generated observations, not
 - Git
 - GitHub
 ## Author
-Forum  Tailor
-B.Tech. Robotics & Automation
+**Forum Tailor**  
+B.Tech. Robotics & Automation  
 Zeal College of Engineering and Research, Pune
-This project was developed as an independent student research project based on concepts learned during an internship at Notiva Solutions.
-The transaction data used in this project is synthetic and was generated using the accompanying Python simulation.
+This project was developed as an independent student research project based on concepts learned during an internship at Notiva Solutions. The transaction data used in this project is synthetic and was generated using the accompanying Python simulation.
 © 2026 Forum Tailor. All rights reserved.
