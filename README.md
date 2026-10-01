@@ -1,6 +1,6 @@
 ## Notiva FX Transactions — Synthetic Research Project
 ## Purpose
-This project converts the FX and cross-border transaction concepts learned during the Notiva Solutions internship into a transparent synthetic-data research project.
+This project applies FX and cross-border transaction concepts learned during my internship at Notiva Solutions to a transparent synthetic-data simulation and quantitative analysis.
 ## Research Question
 How do pricing assumptions, transaction routing, validation and compliance exceptions, processing latency, and reconciliation affect the operational quality of a simplified cross-border FX transaction workflow?
 ## Dataset
@@ -16,14 +16,15 @@ How do pricing assumptions, transaction routing, validation and compliance excep
 - EUR/GBP
 ## Run Order
 Open the project folder in VS Code.
-1. Install dependencies
-python -m pip install -r requirements.txt
-2. Generate the synthetic transaction data: python src/simulate_fx_transactions.py
-3. Generate the analysis results and figures: python src/analyze_fx_transactions.py
-The second script creates the five figures in `figures/` and the four summary CSV files in `results/`.
+1. Install dependencies:
+   `python -m pip install -r requirements.txt`
+2. Generate the synthetic transaction data:
+   `python src/simulate_fx_transactions.py`
+3. Generate the analysis results and figures:
+   `python src/analyze_fx_transactions.py`
+This creates the five figures in `figures/` and the four summary CSV files in `results/`.
 ## Important Interpretation
-The numerical results describe the behavior of this simulation model only.
-They are not:
+The numerical results describe the behavior of this simulation model only. They are not:
 - Notiva performance figures
 - Bank KPIs
 - Real transaction records
@@ -31,23 +32,20 @@ They are not:
 - Predictions of future FX performance
 The project is intended to demonstrate how FX transaction workflows can be represented, simulated, analyzed, and interpreted using Python and synthetic data.
 ## Main Files
-1. Data
+### Data
 - data/scenario_inputs.csv — assumptions used by the simulation.
 - data/transaction_results.csv — one row per synthetic FX transaction.
-2. Results
+### Results
 - results/overall_summary.csv — overall transaction-processing metrics.
 - results/by_currency_pair.csv — comparison of the four currency pairs.
 - results/exception_summary.csv — counts and percentages of transaction exceptions.
 - results/reconciliation_summary.csv — reconciliation results by currency pair.
-3. Figures
+### Figures
 - figures/01_transaction_outcomes.png — overall transaction outcome split.
 - figures/02_stp_by_currency_pair.png — STP comparison across currency pairs.
 - figures/03_latency_by_currency_pair.png — mean and P95 processing latency.
 - figures/04_exception_composition.png — composition of transaction exceptions.
 - figures/05_reconciliation_by_currency_pair.png — reconciliation comparison across currency pairs.
-4. Research Paper
-- paper/Research Paper.docx — editable research paper.
-- paper/Research Paper.pdf — PDF version of the research paper.
 ## Documentation
 - docs/PRESENTATION_GUIDE.md — guide for explaining the project during a presentation.
 - docs/DATA_DICTIONARY.md — plain-English explanation of the CSV fields.
@@ -91,8 +89,11 @@ The results should therefore be interpreted as model-generated observations, not
 - Git
 - GitHub
 ## Author
+
 **Forum Tailor**  
 B.Tech. Robotics & Automation  
 Zeal College of Engineering and Research, Pune
+
 This project was developed as an independent student research project based on concepts learned during an internship at Notiva Solutions. The transaction data used in this project is synthetic and was generated using the accompanying Python simulation.
+
 © 2026 Forum Tailor. All rights reserved.
