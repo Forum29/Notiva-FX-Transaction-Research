@@ -47,7 +47,6 @@ The project is intended to demonstrate how FX transaction workflows can be repre
 - figures/04_exception_composition.png — composition of transaction exceptions.
 - figures/05_reconciliation_by_currency_pair.png — reconciliation comparison across currency pairs.
 ## Documentation
-- docs/PRESENTATION_GUIDE.md — guide for explaining the project during a presentation.
 - docs/DATA_DICTIONARY.md — plain-English explanation of the CSV fields.
 - docs/SOURCE_BASIS.md — basis and sources used for the project.
 ## Scientific Honesty
